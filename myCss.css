@@ -1,0 +1,105 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+#container{
+    background-color: #ccffff;
+    width: 1615px;
+    height: 950px;
+    margin:auto;
+
+}
+#container #header{
+    height: 200px;
+    width: 1615px;
+}
+#container #header h1,h4{ 
+    text-align: center;
+    margin-top: -155px;
+}
+#container #header h1{ 
+        text-align: center;
+        font-size: 100px;
+}
+#container #header h4{ 
+    text-align: center;
+    font-size: 50px;
+    margin-top: 0px;
+}
+#container #header img{
+    width: 150px;
+    height: 125px;
+    margin-left: 370px;
+    margin-top: 35px;
+}
+#container #menu{
+    margin-bottom: 20px;		
+}
+#container #menu ul li a:hover{
+    background-color: #66ffff;
+    color: white;
+}
+#container #menu ul li a:active{
+    text-decoration: none;
+    color: black;
+    font-family: sans-serif;
+}
+#container #menu ul li a:visited{
+    text-decoration: none;
+    color: black;
+    font-family: sans-serif;
+}
+#container #menu #left{
+    background: #00b3b3;
+    width: 259px;
+    height:745px;
+    float: left;
+    display: block;
+    touch-action: manipulation;
+}
+#container #menu #left ul{			
+    margin-top: 10px;
+    display: block;
+}
+#container #menu #left ul li{
+    list-style: none;
+    text-align: center;
+    margin-top: 30px;
+    padding: 5px;
+    letter-spacing: 1px;
+    display: block;
+    font-size: 30px;
+    font-weight: bold;
+    border-top-right-radius: 20px;
+}
+#menu #left ul li ul li :hover{
+    cursor: pointer;
+}
+#container #menu #left ul li a{
+    text-decoration: none;
+    color: #001524;
+}
+#container #menu #center{
+    background-color: #00ffff;
+    width: 1355px;
+    height: 745px;
+    float: left;
+}
+#container #menu #center p{
+    font-size: 50px;
+}
+#container #menu #center ul li{
+    list-style: none;
+    font-size: 40px;
+}
+#container #menu #center h5{
+    color: rgb(51, 68, 78);
+}
+#container #menu #center iframe{
+    width: 450px;
+    height: 178px;
+}
+#center h3{
+    font-size: 29px;
+    font-weight: lighter;
+}
